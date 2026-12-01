@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.claude/logs/
+.claude/settings.local.json
+node_modules/
+*.pem
+*.key
+.DS_Store
+Thumbs.db
