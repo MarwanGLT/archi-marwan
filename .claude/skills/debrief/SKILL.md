@@ -1,6 +1,6 @@
 ---
 name: debrief
-description: Fait le compte rendu structuré d'un événement : rendez-vous client, entretien d'alternance, séance de stage, test terrain. À utiliser juste après l'événement.
+description: Fait le compte rendu structuré d'un événement : rendez-vous client, séance de stage, test terrain. À utiliser juste après l'événement.
 ---
 
 # Debrief

@@ -1,12 +1,12 @@
 # CRM
 
-Une fiche par prospect, client ou entreprise d'alternance : AAAA-MM-JJ_<nom>.md
+Une fiche par prospect ou client : AAAA-MM-JJ_<nom>.md
 
 Modèle :
 
 ```
 # <Nom>
-- Type : client / prospect / entreprise alternance
+- Type : client / prospect
 - Activité concernée :
 - Contact :
 - Source :

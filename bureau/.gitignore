@@ -1,0 +1,7 @@
+status.json
+*.tmp
+*.lock
+hook.log
+app.log
+.profil-app/
+__pycache__/

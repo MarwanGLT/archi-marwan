@@ -6,7 +6,7 @@ description: Réunit le conseil d'agents (CEO, CMO, CTO, Moneymaker, Strategic f
 # Board Marwan
 
 ## Quand l'utiliser
-Décision qui engage plus d'une semaine de travail ou de l'argent : lancer une offre, fixer un prix, choisir une alternance, arrêter une activité.
+Décision qui engage plus d'une semaine de travail ou de l'argent : lancer une offre, fixer un prix, arrêter une activité.
 
 ## Déroulé
 1. Reformuler la question en une phrase fermée (oui/non ou A/B/C) et lister les contraintes connues (memoire/).

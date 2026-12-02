@@ -24,7 +24,6 @@ Construit sur le modèle Archi IA : mémoire en fichiers .md, un agent CEO branc
 |---|---|
 | Une demande large | `Utilise l'agent ceo : <ta demande>` |
 | Une leçon cyber | `Utilise l'agent formateur-cyber : leçon suivante` |
-| Préparer une candidature | `Utilise l'agent coach-alternance avec le skill candidature-alternance pour <entreprise>` |
 | Auditer un site client | `Skill audit-site sur <url>` |
 | Vendre un Pixel | `Skill annonce-revente : Pixel 9 128 Go, acheté <prix>` |
 | Trancher une décision | `node .claude/workflows/board.js "ta question"` |
@@ -39,7 +38,7 @@ CLAUDE.md                  Instructions maîtresses, lues à chaque session
 memoire/                   Le deuxième cerveau (17 fichiers)
 .claude/agents/            13 agents : ceo, cmo, cto, moneymaker, hocs, strategic-foresight,
                            knowledge-keeper, verificateur, veille-concurrents, copywriter,
-                           formateur-cyber, coach-bts, coach-alternance
+                           formateur-cyber, coach-bts
 .claude/skills/            14 skills sur mesure
 .claude/hooks/             demarrage (briefing auto), garde-fou (protection mémoire + secrets),
                            fil-commun (journal des sessions)

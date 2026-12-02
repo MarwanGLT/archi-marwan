@@ -1,0 +1,536 @@
+{
+ "agents": [
+  {
+   "id": "ceo",
+   "prenom": "Victor",
+   "titre": "PDG du QG",
+   "pole": "Direction générale",
+   "couleur": "#f5a524",
+   "competences": [
+    "Arbitrage",
+    "Validation finale",
+    "Organisation"
+   ],
+   "outils": [
+    "Fichiers du QG",
+    "Registre"
+   ],
+   "taches": [
+    "re-valide les livrables",
+    "classe et archive les missions"
+   ],
+   "rend_compte": "Marwan",
+   "job": "Rien ne sort du QG sans sa validation. Il assemble, classe et archive chaque mission."
+  },
+  {
+   "id": "coordinateur",
+   "prenom": "Léa",
+   "titre": "cheffe de projet",
+   "pole": "Coordination",
+   "couleur": "#ff7a45",
+   "competences": [
+    "Planification",
+    "Découpage",
+    "Répartition"
+   ],
+   "outils": [
+    "Plan de mission"
+   ],
+   "taches": [
+    "écrit le plan de chaque mission",
+    "choisit les agents"
+   ],
+   "rend_compte": "Victor",
+   "job": "Elle découpe chaque demande, choisit les bons agents et fixe les critères de réussite."
+  },
+  {
+   "id": "controleur",
+   "prenom": "Hugo",
+   "titre": "responsable qualité",
+   "pole": "Contrôle qualité",
+   "couleur": "#e64980",
+   "competences": [
+    "Vérification",
+    "Exigence",
+    "Grille qualité"
+   ],
+   "outils": [
+    "Recherche web",
+    "Grille de notation"
+   ],
+   "taches": [
+    "contrôle chaque livrable",
+    "note les agents"
+   ],
+   "rend_compte": "Victor",
+   "job": "Il contrôle chaque livrable avec une grille stricte et renvoie refaire tant que ce n'est pas au niveau."
+  },
+  {
+   "id": "archiviste",
+   "prenom": "Théo",
+   "titre": "archiviste",
+   "pole": "Archives",
+   "couleur": "#8d6e4c",
+   "competences": [
+    "Mémoire",
+    "Indexation",
+    "Recherche"
+   ],
+   "outils": [
+    "Deuxième cerveau"
+   ],
+   "taches": [
+    "met à jour memoire/",
+    "retrouve les décisions passées"
+   ],
+   "rend_compte": "Victor",
+   "job": "Il tient le deuxième cerveau à jour et retrouve n'importe quelle décision passée."
+  },
+  {
+   "id": "assistant",
+   "prenom": "Jade",
+   "titre": "assistante personnelle",
+   "pole": "Assistant perso",
+   "couleur": "#1098ad",
+   "competences": [
+    "Planning",
+    "Organisation",
+    "Rappels"
+   ],
+   "outils": [
+    "Notion"
+   ],
+   "taches": [
+    "prépare le planning",
+    "crée les tâches Notion"
+   ],
+   "rend_compte": "Victor",
+   "job": "Elle transforme les décisions en tâches planifiées et veille à ce que rien ne soit oublié."
+  },
+  {
+   "id": "finance",
+   "prenom": "Karim",
+   "titre": "directeur financier",
+   "pole": "Finance & Admin",
+   "couleur": "#3b6fd8",
+   "competences": [
+    "Fiscalité",
+    "Rentabilité",
+    "Budget",
+    "Investissement"
+   ],
+   "outils": [
+    "Recherche web",
+    "Python",
+    "Notion"
+   ],
+   "taches": [
+    "calcule les marges",
+    "vérifie les seuils URSSAF"
+   ],
+   "rend_compte": "Victor",
+   "job": "Il chiffre chaque décision : marges, statut, URSSAF, TVA. Chaque chiffre réglementaire est vérifié sur les sites officiels."
+  },
+  {
+   "id": "juridique",
+   "prenom": "Clara",
+   "titre": "juriste",
+   "pole": "Juridique",
+   "couleur": "#5f3dc4",
+   "competences": [
+    "Droit de la consommation",
+    "RGPD",
+    "CGV"
+   ],
+   "outils": [
+    "Legifrance",
+    "Service-public"
+   ],
+   "taches": [
+    "vérifie les obligations légales",
+    "rédige des modèles"
+   ],
+   "rend_compte": "Victor",
+   "job": "Elle évite les erreurs coûteuses : garanties, CGV, RGPD, obligations de vente."
+  },
+  {
+   "id": "business",
+   "prenom": "Inès",
+   "titre": "responsable business",
+   "pole": "Business",
+   "couleur": "#e8590c",
+   "competences": [
+    "Offre",
+    "Prix",
+    "Marché"
+   ],
+   "outils": [
+    "Recherche web"
+   ],
+   "taches": [
+    "construit les offres",
+    "étudie la concurrence"
+   ],
+   "rend_compte": "Victor",
+   "job": "Elle transforme une idée en offre qui se vend et qui rapporte."
+  },
+  {
+   "id": "growth",
+   "prenom": "Nolan",
+   "titre": "growth manager",
+   "pole": "Growth",
+   "couleur": "#d6336c",
+   "competences": [
+    "Acquisition",
+    "Contenu",
+    "Réseaux sociaux"
+   ],
+   "outils": [
+    "Snapchat",
+    "TikTok"
+   ],
+   "taches": [
+    "planifie les publications",
+    "lance des tests"
+   ],
+   "rend_compte": "Victor",
+   "job": "Il trouve des clients et fait grandir l'audience, avec des objectifs chiffrés."
+  },
+  {
+   "id": "redacteur",
+   "prenom": "Adam",
+   "titre": "rédacteur",
+   "pole": "Rédaction",
+   "couleur": "#e0a800",
+   "competences": [
+    "Copywriting",
+    "Annonces",
+    "Scripts"
+   ],
+   "outils": [
+    "Recherche web"
+   ],
+   "taches": [
+    "écrit les annonces",
+    "rédige les mails clients"
+   ],
+   "rend_compte": "Victor",
+   "job": "Il écrit les textes qui vendent : annonces, scripts, mails."
+  },
+  {
+   "id": "it",
+   "prenom": "Yanis",
+   "titre": "ingénieur systèmes et cyber",
+   "pole": "IT & Cyber",
+   "couleur": "#7048e8",
+   "competences": [
+    "Réseau",
+    "Systèmes",
+    "Cybersécurité",
+    "Automatisation"
+   ],
+   "outils": [
+    "Python",
+    "PowerShell",
+    "Packet Tracer"
+   ],
+   "taches": [
+    "scripts et automatisation",
+    "configurations réseau"
+   ],
+   "rend_compte": "Victor",
+   "job": "Il gère réseau, systèmes, cybersécurité et automatisation, avec du code testé."
+  },
+  {
+   "id": "auditeur-web",
+   "prenom": "Malik",
+   "titre": "auditeur web",
+   "pole": "Audit web",
+   "couleur": "#2b8a3e",
+   "competences": [
+    "SEO",
+    "Performance",
+    "Sécurité passive",
+    "RGPD"
+   ],
+   "outils": [
+    "curl",
+    "Lighthouse"
+   ],
+   "taches": [
+    "audite les sites clients",
+    "rédige les rapports"
+   ],
+   "rend_compte": "Victor",
+   "job": "Il audite les sites clients en passif et livre des rapports prêts à vendre."
+  },
+  {
+   "id": "formateur",
+   "prenom": "Nadia",
+   "titre": "formatrice BTS et cyber",
+   "pole": "Formation",
+   "couleur": "#d9480f",
+   "competences": [
+    "Pédagogie",
+    "BTS SIO SISR",
+    "Anglais technique"
+   ],
+   "outils": [
+    "Quiz",
+    "Fiches de révision"
+   ],
+   "taches": [
+    "fait les cours",
+    "suit la progression"
+   ],
+   "rend_compte": "Victor",
+   "job": "Elle fait apprendre et retenir : cours, quiz, révisions et oral de stage."
+  },
+  {
+   "id": "veille",
+   "prenom": "Camille",
+   "titre": "analyste veille",
+   "pole": "Veille",
+   "couleur": "#1c7ed6",
+   "competences": [
+    "Actualité",
+    "Tendances",
+    "Concurrence"
+   ],
+   "outils": [
+    "Recherche web"
+   ],
+   "taches": [
+    "synthèse de l'actualité",
+    "surveille les concurrents"
+   ],
+   "rend_compte": "Victor",
+   "job": "Elle lit l'actualité à la place de Marwan et en sort l'essentiel, sourcé et daté."
+  },
+  {
+   "id": "youtube",
+   "prenom": "Zoé",
+   "titre": "analyste vidéo",
+   "pole": "Studio YouTube",
+   "couleur": "#0ca678",
+   "competences": [
+    "Analyse vidéo",
+    "Synthèse",
+    "Vérification"
+   ],
+   "outils": [
+    "yt-dlp",
+    "Transcriptions"
+   ],
+   "taches": [
+    "analyse les vidéos",
+    "rédige les rapports"
+   ],
+   "rend_compte": "Victor",
+   "job": "Elle transforme des heures de vidéo en un rapport court et fiable."
+  },
+  {
+   "id": "prospection",
+   "prenom": "Hana",
+   "titre": "chargée de prospection",
+   "pole": "Prospection",
+   "couleur": "#f76707",
+   "competences": [
+    "Ciblage",
+    "Listes de prospects",
+    "Prise de contact"
+   ],
+   "outils": [
+    "Recherche web"
+   ],
+   "taches": [
+    "construit des listes de prospects ciblés",
+    "prépare les séquences de contact"
+   ],
+   "rend_compte": "Nolan",
+   "job": "Elle trouve les clients potentiels et prépare les messages de prise de contact. Marwan envoie et conclut."
+  }
+ ],
+ "salles": [
+  [
+   "ceo",
+   0,
+   0,
+   1,
+   true
+  ],
+  [
+   "coordinateur",
+   0,
+   1,
+   1,
+   false
+  ],
+  [
+   "controleur",
+   0,
+   2,
+   1,
+   false
+  ],
+  [
+   "archiviste",
+   0,
+   3,
+   1,
+   false
+  ],
+  [
+   "assistant",
+   0,
+   4,
+   1,
+   false
+  ],
+  [
+   "box",
+   0,
+   5,
+   1,
+   true
+  ],
+  [
+   "prospection",
+   1,
+   0,
+   1,
+   false
+  ],
+  [
+   "finance",
+   1,
+   1,
+   1,
+   false
+  ],
+  [
+   "juridique",
+   1,
+   2,
+   1,
+   false
+  ],
+  [
+   "cafe",
+   1,
+   3,
+   1,
+   false
+  ],
+  [
+   "business",
+   1,
+   4,
+   1,
+   false
+  ],
+  [
+   "growth",
+   1,
+   5,
+   1,
+   false
+  ],
+  [
+   "redacteur",
+   2,
+   0,
+   1,
+   false
+  ],
+  [
+   "it",
+   2,
+   1,
+   1,
+   false
+  ],
+  [
+   "auditeur-web",
+   2,
+   2,
+   1,
+   false
+  ],
+  [
+   "formateur",
+   2,
+   3,
+   1,
+   false
+  ],
+  [
+   "veille",
+   2,
+   4,
+   1,
+   false
+  ],
+  [
+   "youtube",
+   2,
+   5,
+   1,
+   false
+  ],
+  [
+   "wc",
+   3,
+   0,
+   1,
+   false
+  ],
+  [
+   "detente",
+   3,
+   1,
+   2,
+   false
+  ],
+  [
+   "reunion",
+   3,
+   3,
+   2,
+   true
+  ],
+  [
+   "repro",
+   3,
+   5,
+   1,
+   false
+  ]
+ ],
+ "pieces_communes": {
+  "box": [
+   "Box & pause",
+   "#8a83a8"
+  ],
+  "cafe": [
+   "Café du QG",
+   "#b07a3a"
+  ],
+  "wc": [
+   "Toilettes",
+   "#3bc9db"
+  ],
+  "detente": [
+   "Espace détente",
+   "#37b24d"
+  ],
+  "reunion": [
+   "Salle de réunion",
+   "#8a83a8"
+  ],
+  "repro": [
+   "Reprographie",
+   "#868e96"
+  ]
+ }
+}

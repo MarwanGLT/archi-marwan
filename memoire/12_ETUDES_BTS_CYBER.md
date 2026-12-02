@@ -13,12 +13,16 @@
 ## Oral de stage
 - En anglais, 5 minutes, noté sur 20
 
-## Alternance
-- Recherche pour 2026-2027, entreprise informatique, région toulousaine
-
 ## Veille technologique
 - Sujet : fuites de données et protection des informations
 - Outil : Google Alerts (6 alertes)
+
+## Bug bounty (à partir de 07/12/2026)
+- **Objectif à terme** : Meta Bug Bounty (bugbounty.meta.com)
+- **Plan** : 8 semaines, 07/12/2026 → 25/01/2027 (~37 h), labs PortSwigger + TryHackMe
+- **Règle absolue** : tests par Marwan seul dans le périmètre, agents ne testent rien
+- **Cadre légal, 5 règles absolues, points ouverts** : see memoire/bug-bounty.md
+- **Arbitrage priorités** : 1. labo GLPI (prêt avant 04/01), 2. anglais (2×20 min/sem non négociable), 3. bug bounty
 
 ## Progression cyber
 Point de départ : zéro, apprentissage leçon par leçon.

@@ -10,7 +10,6 @@
 ## Canaux à tester
 - Leboncoin / Vinted pour les Pixel
 - Cold email et démarchage local pour Lucide et les audits (skill cold-email)
-- LinkedIn pour l'alternance (coach-alternance)
 
 ## Pipeline
 Le détail par prospect ou client vit dans `crm/` : un fichier par contact, nommé `AAAA-MM-JJ_nom.md`.

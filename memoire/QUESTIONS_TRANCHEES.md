@@ -7,3 +7,4 @@ Ces questions sont réglées. Aucun agent ne les rouvre sans demande explicite d
 - Nouveau projet business : pas de stock, service/digital, mené seul
 - Niche padel-accessoires : écartée
 - Skills : uniquement sur mesure. Les skills trouvées en ligne servent de matière première à comparer (skill `comparaison-skills`), jamais copiées telles quelles
+- Alternance : Marwan n'en a pas et n'en cherche plus (2026-12-02)

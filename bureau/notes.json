@@ -1,0 +1,165 @@
+{
+ "agents": {
+  "ceo": {
+   "elo": 1520,
+   "livrables": 2,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {
+    "2026-12": 2
+   },
+   "erreurs": [],
+   "tendance": [
+    [
+     "2026-12-02T13:41:33+00:00",
+     10
+    ],
+    [
+     "2026-12-02T14:33:51+00:00",
+     10
+    ]
+   ]
+  },
+  "coordinateur": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "controleur": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "archiviste": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "assistant": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "direction": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "finance": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "juridique": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "business": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "growth": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "redacteur": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "it": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "auditeur-web": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "formateur": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "veille": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "youtube": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  }
+ },
+ "valides": 0,
+ "a_contre_controler": [],
+ "contre_controles": 0,
+ "erreurs_ratees_hugo": 0,
+ "signalements": 0,
+ "historique": []
+}

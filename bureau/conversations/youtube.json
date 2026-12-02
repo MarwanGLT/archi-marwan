@@ -1,0 +1,20 @@
+{
+ "id": "youtube",
+ "session_id": "55549dff-6a69-44d9-b519-64cd13a7030d",
+ "messages": [
+  {
+   "role": "marwan",
+   "texte": "que fais tu",
+   "t": "2026-12-02T13:21:12+00:00"
+  },
+  {
+   "role": "youtube",
+   "texte": "Je suis Zoé, l'agent YouTube du QG. Voici ce que je fais :\n\n- Je cherche les vidéos YouTube les plus pertinentes pour un sujet que tu me donnes.\n- Je récupère leurs transcriptions, avec le script `.claude/scripts/vtt2txt.py` pour convertir les sous-titres en texte.\n- J'en tire les informations utiles et je rédige un rapport court.\n- Ce rapport passe par le contrôleur (Hugo), puis par le CEO, qui l'archive. L'archiviste met ensuite à jour `memoire/`.\n\nTa demande est une question de conversation, pas un travail. Je n'ai donc ni créé de mission ni lancé le contrôleur, le CEO ou l'archiviste, comme le prévoit `CLAUDE.md`.\n\nPour m'utiliser, donne-moi un sujet. Exemples : \"les meilleures vidéos pour apprendre GLPI avant le stage\" ou \"ce que disent les vidéos sur la revente de Pixel GrapheneOS\".\n\nLivrable final : aucun pour cette demande.",
+   "t": "2026-12-02T13:21:24+00:00",
+   "etapes": [],
+   "tokens": 31273,
+   "erreur": false
+  }
+ ],
+ "en_cours": false
+}
