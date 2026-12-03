@@ -80,6 +80,16 @@ table{border-collapse:collapse;width:100%}
 .md .bref{background:#fff;border-radius:14px;padding:14px 18px;border-left:5px solid #5f3dc4;margin:0 0 14px}
 .md .bref h2{border:0;margin:0 0 6px;padding:0}
 .md blockquote{margin:0 0 10px;padding:8px 14px;background:#fff;border-radius:10px;color:#4b3f7a}
+
+#railAgents{position:fixed;left:0;top:70px;bottom:0;width:188px;z-index:6;display:flex;flex-direction:column;gap:4px;padding:8px;overflow:auto;background:rgba(255,255,255,.10);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);border-right:1px solid rgba(255,255,255,.2)}
+#railAgents .ra{flex:1 1 0;min-height:42px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.32);border:0;border-radius:12px;padding:5px 8px;cursor:pointer;text-align:left;color:#1f1b3a;font-family:inherit}
+#railAgents .ra:hover{background:rgba(255,255,255,.6)}
+#railAgents .ra .av{width:30px;height:30px;border-radius:9px;background:rgba(255,255,255,.5);flex:none;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#railAgents .ra .tx{flex:1;min-width:0;line-height:1.15}
+#railAgents .ra .nm{font-weight:700;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#railAgents .ra .jb{font-size:11px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+#railAgents .ra .dot{width:9px;height:9px;border-radius:50%;flex:none}
+@media(max-width:760px){#railAgents{display:none}}
 </style>
 </head>
 <body>
@@ -96,6 +106,7 @@ table{border-collapse:collapse;width:100%}
   <span id="zoneStop"><button class="btn red" id="bStopTout" type="button" title="Arrête tous les travaux lancés depuis le bureau">■ Tout arrêter</button></span>
   <div class="titre"><h1>QUARTIER GÉNÉRAL</h1><small id="maj">connexion…</small></div>
 </header>
+<div id="railAgents" aria-label="Liste des agents"></div>
 <main>
   <div id="scene"><canvas id="ecran" aria-label="Bureau du QG en pixel art : clique sur un agent pour ouvrir sa fiche"></canvas></div>
   <aside id="panneau"></aside>
@@ -434,6 +445,14 @@ function rendrePanneau(){
 
 // =============================================================== API
 async function api(url,body){try{const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});return await r.json();}catch(e){return {ok:false,erreur:"serveur injoignable"};}}
+function construireRail(){if(!CFG||!CFG.agents)return;const R=document.getElementById("railAgents");if(!R)return;R.innerHTML="";
+  CFG.agents.forEach(a=>{const b=document.createElement("button");b.type="button";b.className="ra";b.dataset.id=a.id;
+    const av=document.createElement("span");av.className="av";try{av.appendChild(avatar(a.id,26,a.couleur,false));}catch(e){}
+    const tx=document.createElement("span");tx.className="tx";tx.innerHTML='<span class="nm">'+esc(a.prenom)+'</span><span class="jb" style="color:'+a.couleur+'">'+esc(a.pole)+'</span>';
+    const dot=document.createElement("span");dot.className="dot";dot.id="rdot-"+a.id;
+    b.append(av,tx,dot);b.onclick=()=>ouvrirFiche(a.id,"infos");R.appendChild(b);});
+  majRail();}
+function majRail(){if(!CFG||!CFG.agents)return;CFG.agents.forEach(a=>{const d=document.getElementById("rdot-"+a.id);if(!d)return;const p=persos[a.id];const m=p?p.mode:"";d.style.background=m==="travaille"?"#40c057":m==="pause"?"#fab005":"#74c0fc";d.title=m==="travaille"?"au travail":m==="pause"?"en pause":"au poste";});}
 function appliquer(d){
   STATUS=d; const prevEmp=CL&&(CL.agents.find(a=>a.employe_du_mois)||{}).id; CL=d.classement||CL;
   if(CFG&&CL&&prevEmp!==(CL.agents.find(a=>a.employe_du_mois)||{}).id)dessinerFond();
@@ -447,6 +466,7 @@ function appliquer(d){
   if(!stopAffiche){rendreStop();stopAffiche=true;}else{const b=$("bStopTout");if(b)b.textContent="■ Tout arrêter"+(d.processus?` (${d.processus})`:"");}
   if($("vClassement").classList.contains("on"))rendreClassement();
   if(ficheOuverte&&ongletFiche==="infos")rendreFiche();
+  majRail();
 }
 async function poll(){try{const r=await fetch("status.json",{cache:"no-store"});if(!r.ok)throw 0;appliquer(await r.json());}catch(e){$("maj").textContent="serveur injoignable";} setTimeout(poll,POLL);}
 
@@ -681,7 +701,7 @@ function lancerDemo(){
   try{const r=await fetch("api/config");CFG=await r.json();}catch(e){}
   if(!CFG||!CFG.agents){try{CFG=await (await fetch("agents.json")).json();}catch(e){$("maj").textContent="configuration introuvable";return;}}
   $("sAgents").textContent=CFG.agents.length;
-  construire(); redim(); addEventListener("resize",redim); requestAnimationFrame(frame);
+  construire(); construireRail(); redim(); addEventListener("resize",redim); requestAnimationFrame(frame);
   if(DEMO)lancerDemo(); else poll();
 })();
 </script>
