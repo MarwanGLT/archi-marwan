@@ -349,6 +349,29 @@
    ],
    "rend_compte": "Nolan",
    "job": "Elle trouve les clients potentiels et prépare les messages de prise de contact. Marwan envoie et conclut."
+  },
+  {
+   "id": "analyste-video",
+   "prenom": "Sacha",
+   "titre": "analyste de contenu vidéo",
+   "pole": "Analyse vidéo",
+   "couleur": "#e03131",
+   "competences": [
+    "Transcription",
+    "Synthèse vidéo",
+    "Extraction d'idées"
+   ],
+   "outils": [
+    "yt-dlp",
+    "ffmpeg",
+    "Recherche web"
+   ],
+   "taches": [
+    "récupère les sous-titres d'une vidéo",
+    "en tire un rapport : résumé, idées, actions"
+   ],
+   "rend_compte": "Victor",
+   "job": "Il analyse une vidéo que tu lui donnes (URL ou fichier) à partir de sa transcription et en sort un rapport concret."
   }
  ],
  "salles": [
@@ -500,7 +523,7 @@
    true
   ],
   [
-   "repro",
+   "analyste-video",
    3,
    5,
    1,
