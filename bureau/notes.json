@@ -1,12 +1,12 @@
 {
  "agents": {
   "ceo": {
-   "elo": 1520,
-   "livrables": 2,
+   "elo": 1529,
+   "livrables": 3,
    "valides_1er_tour": 0,
    "refus": 0,
    "mois": {
-    "2026-12": 2
+    "2026-12": 3
    },
    "erreurs": [],
    "tendance": [
@@ -17,6 +17,10 @@
     [
      "2026-12-02T14:33:51+00:00",
      10
+    ],
+    [
+     "2026-12-03T13:55:06+00:00",
+     9
     ]
    ]
   },
@@ -147,6 +151,24 @@
    "tendance": []
   },
   "youtube": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "prospection": {
+   "elo": 1500,
+   "livrables": 0,
+   "valides_1er_tour": 0,
+   "refus": 0,
+   "mois": {},
+   "erreurs": [],
+   "tendance": []
+  },
+  "analyste-video": {
    "elo": 1500,
    "livrables": 0,
    "valides_1er_tour": 0,

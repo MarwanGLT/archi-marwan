@@ -10,7 +10,13 @@
       "Bash(git diff:*)",
       "Bash(git add:*)",
       "Bash(git commit:*)",
-      "Bash(node .claude/workflows/board.js:*)"
+      "Bash(node .claude/workflows/board.js:*)",
+      "Bash(yt-dlp:*)",
+      "Bash(py -m yt_dlp:*)",
+      "Bash(python -m yt_dlp:*)",
+      "Bash(python .claude/scripts/vtt2txt.py:*)",
+      "Bash(py .claude/scripts/vtt2txt.py:*)",
+      "Bash(python3 .claude/scripts/vtt2txt.py:*)"
     ],
     "deny": [
       "Read(./.env)",
