@@ -81,7 +81,10 @@ table{border-collapse:collapse;width:100%}
 .md .bref h2{border:0;margin:0 0 6px;padding:0}
 .md blockquote{margin:0 0 10px;padding:8px 14px;background:#fff;border-radius:10px;color:#4b3f7a}
 
-#railAgents{position:fixed;left:0;top:70px;bottom:0;width:188px;z-index:6;display:flex;flex-direction:column;gap:4px;padding:8px;overflow:auto;background:rgba(255,255,255,.10);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);border-right:1px solid rgba(255,255,255,.2)}
+#railAgents{position:fixed;left:0;top:152px;bottom:0;width:188px;z-index:6;display:flex;flex-direction:column;gap:4px;padding:8px;overflow:auto;background:rgba(255,255,255,.10);backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px);border-right:1px solid rgba(255,255,255,.2);transition:transform .25s ease}
+#railAgents.ferme{transform:translateX(-100%)}
+#railToggle{position:fixed;top:50%;left:188px;transform:translateY(-50%);z-index:7;width:22px;height:56px;border:0;border-radius:0 11px 11px 0;background:rgba(40,33,58,.9);color:#fff;cursor:pointer;font:16px/1 Consolas,monospace;transition:left .25s ease}
+#railToggle.ferme{left:0}
 #railAgents .ra{flex:1 1 0;min-height:42px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.32);border:0;border-radius:12px;padding:5px 8px;cursor:pointer;text-align:left;color:#1f1b3a;font-family:inherit}
 #railAgents .ra:hover{background:rgba(255,255,255,.6)}
 #railAgents .ra .av{width:30px;height:30px;border-radius:9px;background:rgba(255,255,255,.5);flex:none;display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -451,6 +454,7 @@ function construireRail(){if(!CFG||!CFG.agents)return;const R=document.getElemen
     const tx=document.createElement("span");tx.className="tx";tx.innerHTML='<span class="nm">'+esc(a.prenom)+'</span><span class="jb" style="color:'+a.couleur+'">'+esc(a.pole)+'</span>';
     const dot=document.createElement("span");dot.className="dot";dot.id="rdot-"+a.id;
     b.append(av,tx,dot);b.onclick=()=>ouvrirFiche(a.id,"infos");R.appendChild(b);});
+  if(!document.getElementById("railToggle")){const rt=document.createElement("button");rt.id="railToggle";rt.type="button";rt.textContent="\u25C0";rt.title="Masquer la barre";document.body.appendChild(rt);rt.onclick=()=>{const R=document.getElementById("railAgents");const f=R.classList.toggle("ferme");rt.classList.toggle("ferme",f);rt.textContent=f?"\u25B6":"\u25C0";rt.title=f?"Afficher la barre":"Masquer la barre";};}
   majRail();}
 function majRail(){if(!CFG||!CFG.agents)return;CFG.agents.forEach(a=>{const d=document.getElementById("rdot-"+a.id);if(!d)return;const p=persos[a.id];const m=p?p.mode:"";d.style.background=m==="travaille"?"#40c057":m==="pause"?"#fab005":"#74c0fc";d.title=m==="travaille"?"au travail":m==="pause"?"en pause":"au poste";});}
 function appliquer(d){
