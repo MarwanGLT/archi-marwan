@@ -16,7 +16,10 @@
       "Bash(python -m yt_dlp:*)",
       "Bash(python .claude/scripts/vtt2txt.py:*)",
       "Bash(py .claude/scripts/vtt2txt.py:*)",
-      "Bash(python3 .claude/scripts/vtt2txt.py:*)"
+      "Bash(python3 .claude/scripts/vtt2txt.py:*)",
+      "Bash(python bureau/noter.py:*)",
+      "Bash(py bureau/noter.py:*)",
+      "Bash(python3 bureau/noter.py:*)"
     ],
     "deny": [
       "Read(./.env)",

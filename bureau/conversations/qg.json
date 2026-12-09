@@ -200,6 +200,32 @@
    ],
    "tokens": 15519476,
    "erreur": false
+  },
+  {
+   "role": "marwan",
+   "texte": "Nouvelle mission : prospection audits de sites à Toulouse. Tout le contexte est dans prospection-cibles/BRIEF-prospection-toulouse.md (8 prospects vérifiés à la main, brouillons dans prospection-test/brouillons/). Je veux : 1) une grille de prix pour 3 offres, 2) une vérification juridique des arguments et de la méthode de prospection, 3) les messages finaux et des scripts d'appel de 30 secondes pour les 8 prospects, sans ajouter de constat non vérifié, 4) un plan d'action avec une relance unique à J+7. Ne contactez personne.",
+   "t": "2026-12-03T16:19:08+00:00"
+  },
+  {
+   "role": "ceo",
+   "texte": "La mission de prospection est terminée, validée par le CEO, archivée et enregistrée dans `memoire/`. Personne n'a été contacté.\n\n- **Prix (hypothèses à tester) :** A remise en ligne 190 €, B mise en conformité 290 €, C audit complet 390 €. Chaque prospect a son offre. Le prospect 8 (Élégance) se voit proposer B ou rien.\n- **Juridique :**\n  - Les brouillons citaient la LCEN art. 6 III, qui est périmé : l'obligation est à l'art. 1-1 et la sanction à l'art. 1-2.\n  - Les messages ne citent aucune sanction et n'affirment aucun « non conforme ».\n  - L'email B2B est autorisé avec identité, source du contact et opposition.\n  - La fin de Bloctel au 11/08/2026 est confirmée, mais ne concerne que les consommateurs.\n- **Messages :** 8 messages finaux, 6 scripts d'appel de 70 à 77 mots, sans aucun constat hors brief. Le copyright 2018 de Lazorthes n'est pas utilisé.\n- **Plan :** Medip d'abord, Élégance en dernier, une seule relance à J+7. Ensuite, un tableau de suivi à 9 colonnes.\n- **À décider avant d'envoyer :** HT ou TTC, SIREN et déclaration (rien de payant avant), les champs `[nom / SIREN à compléter]` et `[email à compléter]`. Avant d'agir : l'adresse email de Drive Diag est-elle publiée sur le site, et la panne de Medip existe-t-elle encore ? Le numéro de Medip vient de l'annuaire Bottin, non vérifié.\n- **Écart à trancher :** le texte prévoit un second appel si le prospect l'accepte pendant le premier, alors que le juridique prévoit un seul appel.\n\nContrôles : 2 tours chacun pour business, juridique et prospection (6 au total). Leurs NOTE_JSON figurent plus haut dans l'échange.\n\nLivrable final : `archives/prospection/20261203-1100-prospection-audits-toulouse/livrable-final.md`\n\nLa mission du studio de lancement digital reste en suspens, avec `juridique-v2`, les contrôles et finance à faire.",
+   "t": "2026-12-03T16:48:48+00:00",
+   "etapes": [
+    "Hana : commence : Messages et scripts prospects",
+    "Hana : terminé : Messages et scripts prospects",
+    "Hugo : commence : Contrôle prospection v1",
+    "Hugo : REFUSÉ : Contrôle prospection v1",
+    "Hana : commence : Prospection v2",
+    "Hana : terminé : Prospection v2",
+    "Hugo : commence : Contrôle prospection v2",
+    "Hugo : VALIDÉ : Contrôle prospection v2",
+    "Victor : commence : Validation finale CEO",
+    "Victor : VALIDÉ : Validation finale CEO",
+    "Théo : commence : Archiviste mode 1",
+    "Théo : terminé : Archiviste mode 1"
+   ],
+   "tokens": 20535244,
+   "erreur": false
   }
  ],
  "en_cours": false

@@ -4,5 +4,6 @@
   "e7a9ca12": "Message de Marwan envoyé depuis le chat général du bureau du QG. Si c'est une demande de travail, applique le pipeline complet de CLAUDE.md. Si c'est une simple…",
   "55549dff": "Demande directe de Marwan à l'agent `youtube` (Zoé), envoyée depuis le bureau du QG. Applique le circuit court, sans passer par le Coordinateur : 1. Crée la mis…",
   "bade0b89": "Message de Marwan envoyé depuis le chat général du bureau du QG. Si c'est une demande de travail, applique le pipeline complet de CLAUDE.md. Si c'est une simple…",
-  "a3e5fe27": "push"
+  "a3e5fe27": "push",
+  "71c754fd": "Another Claude session sent a message: <agent-message from=\"a45095030223570e3\"> [Subagent hand-back] The text below is the final report of a subagent this sessi…"
 }

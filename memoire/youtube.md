@@ -122,6 +122,28 @@ Vidéo 202 s, 30 200 vues : contexte persistant = qualité du rendu IA (sans mod
 - Cas d'usage : vidéos sans sous-titres, indépendance serveurs (pas de Whisper.com API)
 - Limitation : transcription auto non relue (mot « rêves » probablement « règles » à 02:04)
 
+## Analyse TikTok @soufyane_derdour : « 5 compétences à 20 ans » (2026-12-09)
+Vidéo 178 s (~2:58), ~570 600 vues, ~119 000 likes : transcription incomplète, apport faible pour le QG.
+
+**Limitation critique**
+- Transcription Whisper s'arrête à 02:52 : seule compétence n°1 couverte
+- Compétences 2–5 inconnues
+- Vidéo non regardée (transcription audio seule, pas de sous-titres à l'écran)
+
+**Contenu (n°1 seule)**
+- Adapter son langage au contexte (quartier, famille, travail) : « caméléon »
+- Intelligence émotionnelle : repérer qui décide, quand se taire, quand négocier
+- Affirmation : opinion sans source (« QE très élevé » probable erreur Whisper)
+
+**Verdict**
+- Contenu motivationnel généraliste, aucune nouvelle décision ou chiffre marchand
+- Pas de nouvelle action système ou skill
+- Application optionnelle : adapter registre des scripts prospection-audits-toulouse (artisan vs gérant) → non urgent
+
+**Prochaines actions**
+1. Aucun chantier sur « 5 compétences »
+2. Si Marwan veut compétences 2–5 : retrouver suite vidéo compte et relancer analyste-video
+
 ## Limitation connue
 - 5e vidéo analyse `20261202-1903-analyse-video-4-niveaux` INTROUVABLE. Non reconstituée.
 - Noms modèles (Opus 5.5, Fable), tarifs, fonctions Cowork/Dispatch, anecdotes sécurité V4 : non vérifiés

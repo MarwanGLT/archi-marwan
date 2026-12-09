@@ -58,4 +58,6 @@ Termine ta réponse à la session principale par exactement ces deux lignes :
 VERDICT: VALIDÉ   (ou VERDICT: REFUSÉ)
 NOTE_JSON: {"agent":"<id>","tour":<N>,"scores":[n1,n2,n3,n4,n5,n6],"verdict":"VALIDÉ|REFUSÉ","erreur_factuelle":false,"incertitude_cachee":false,"difficulte":3,"fichier":"<chemin du livrable>","erreurs":["<erreur courte>"]}
 ```
+**Important pour le classement** : écris cette ligne NOTE_JSON en toute dernière ligne de ton fichier `controle-<agent>-v<N>.md`, en plus de ta réponse. Sans elle, l'agent n'est pas noté.
+
 Pour un contre-contrôle à l'aveugle, ajoute `"contre_controle": true` dans NOTE_JSON.

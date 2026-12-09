@@ -7,3 +7,7 @@ bureau/hook.log
 bureau/conversations/
 bureau/.profil-app/
 *.zip
+
+# Resultats de prospect_audit (contiennent des emails de prospects)
+prospection/
+prospection-test/
