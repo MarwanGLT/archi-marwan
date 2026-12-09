@@ -61,6 +61,7 @@ Pour toute demande de travail (pas pour une simple question de conversation) :
 
 5 bis. **Archiviste**
    - Après chaque archivage, lancer `archiviste` (mode 1) sur `archives/<pôle>/<ID>/` pour mettre à jour `memoire/`.
+   - Puis `python bureau/cerveau.py archives/<pôle>/<ID>` : ajoute le livrable au cerveau Obsidian (notes reliées dans `memoire/livrables/`). Tout ce que produit le QG rejoint ainsi le cerveau.
    - Puis enregistrer les notes du classement en lançant : `python bureau/noter.py archives/<pôle>/<ID>` (ou `py` sous Windows). C'est ce qui fait bouger le classement Elo, même en mode terminal.
    - Pas de contrôle sur cette étape : c'est de la tenue de mémoire, pas un livrable.
 
