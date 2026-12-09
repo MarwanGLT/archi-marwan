@@ -73,6 +73,7 @@ Si Marwan demande ce qui a été décidé, trouvé ou produit auparavant, lancer
 
 ## Notation des agents
 
+- Quand le contrôleur REFUSE un livrable, l'archiviste ajoute une règle courte dans `memoire/regles-apprises.md` (la cause du refus, formulée comme une consigne à ne plus répéter). Les agents lisent ce fichier avant de produire.
 - Chaque agent est noté automatiquement (classement Elo, de 1 à 5 étoiles) à partir des contrôles d'Hugo. Le classement est dans `bureau/classement.md`.
 - Objectif de chaque agent, à lui rappeler en le lançant : **avoir la meilleure note en étant le plus utile et le plus exact possible**. Signaler une incertitude n'est jamais pénalisé ; la cacher l'est lourdement.
 - Avant de lancer un agent, si `memoire/epreuve/<agent>.md` existe et commence par « # Mise à l'épreuve », transmets son contenu à l'agent et demande à Hugo un contrôle renforcé.

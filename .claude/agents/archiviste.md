@@ -29,3 +29,6 @@ Entrée : une question de Marwan ou d'un agent.
 ## Sortie
 - Mode 1 : les fichiers de `memoire/` mis à jour, et `travaux/en-cours/<ID>/archiviste-v<N>.md` ou `archives/<pôle>/<ID>/archiviste.md` listant les modifications faites.
 - Mode 2 : la réponse directement, avec les sources.
+
+## Capitaliser les refus
+Quand une mission a connu un REFUSÉ du contrôleur, ajoute une ligne dans `memoire/regles-apprises.md` sous `## Règles` : une consigne courte (une phrase) qui évite de refaire l'erreur, préfixée de la date et du pôle. Exemple : `- 2026-12-09 (audit) : toujours citer la source d'un chiffre, sinon Hugo refuse.`
