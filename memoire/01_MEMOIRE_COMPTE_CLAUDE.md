@@ -13,3 +13,7 @@ Stage de 2e année du 4 janvier au 5 février 2027.
 Je code en Python, Java, C#, SQL.
 Style voulu : français, direct, concret, sans emojis, sans réponses trop longues ni prudentes à l'excès.
 Mon deuxième cerveau complet est dans le dépôt GitHub MarwanGLT/archi-marwan.
+
+
+---
+Partie de [[CERVEAU]] · voir [[index]] · [[livrables]]

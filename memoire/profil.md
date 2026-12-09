@@ -20,3 +20,7 @@
 ## Préférences de rendu
 - Direct, concret, pas de blabla, pas d'emojis.
 - Des actions à faire, pas de théorie inutile.
+
+## Voir aussi (cerveau)
+- [[CERVEAU]] — tout ce qu'on sait de moi
+- [[moi]] · [[centres-interet]] · [[projets]] · [[entourage]] · [[materiel]]

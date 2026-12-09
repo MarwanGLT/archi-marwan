@@ -1,0 +1,58 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "file:CERVEAU OR file:projets OR file:livrables OR file:index",
+      "color": {
+        "a": 1,
+        "rgb": 16739229
+      }
+    },
+    {
+      "query": "file:moi OR file:centres-interet OR file:materiel OR file:vehicules OR file:entourage OR file:alimentation",
+      "color": {
+        "a": 1,
+        "rgb": 5090807
+      }
+    },
+    {
+      "query": "path:livrables",
+      "color": {
+        "a": 1,
+        "rgb": 16106843
+      }
+    },
+    {
+      "query": "file:studio OR file:audit-site OR file:prospection OR file:revente OR file:snack OR file:micro OR file:ia-locale OR file:qg-archi OR file:nouveau",
+      "color": {
+        "a": 1,
+        "rgb": 5361510
+      }
+    },
+    {
+      "query": "file:ETUDES OR file:bug-bounty OR file:apprentissage OR file:analyste OR file:profil",
+      "color": {
+        "a": 1,
+        "rgb": 9926138
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 1.2,
+  "nodeSizeMultiplier": 1.6,
+  "lineSizeMultiplier": 0.7,
+  "collapse-forces": false,
+  "centerStrength": 0.42,
+  "repelStrength": 14,
+  "linkStrength": 0.8,
+  "linkDistance": 230,
+  "scale": 2.2045407685048546,
+  "close": true
+}

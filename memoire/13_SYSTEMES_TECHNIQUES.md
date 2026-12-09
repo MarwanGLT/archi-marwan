@@ -16,3 +16,7 @@
 - Aucun secret dans ce dépôt (tokens, mots de passe, clés API) : utiliser un fichier .env local, ignoré par git
 - Hooks écrits en Node.js (.mjs) : Node 18 ou plus requis
 - Le workflow board.js utilise la commande `claude` en mode non interactif (`claude -p`)
+
+
+---
+Partie de [[CERVEAU]] · voir [[index]] · [[livrables]]

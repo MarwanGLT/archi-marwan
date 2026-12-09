@@ -22,3 +22,7 @@
 ## Qui met à jour
 - L'agent qui a fait le travail propose la mise à jour.
 - knowledge-keeper vérifie la cohérence une fois par semaine.
+
+
+---
+Partie de [[CERVEAU]] · voir [[index]] · [[livrables]]

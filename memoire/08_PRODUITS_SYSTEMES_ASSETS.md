@@ -18,3 +18,7 @@
 - Agent formateur IT relié à Notion (base des notions apprises) et Gmail (récap)
 - Serveurs MCP n8n et Notion côté Claude desktop
 - Google Alerts : 6 alertes de veille sur les fuites de données
+
+
+---
+Partie de [[CERVEAU]] · voir [[index]] · [[livrables]]

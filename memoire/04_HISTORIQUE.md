@@ -11,3 +11,7 @@ Journal daté, du plus récent au plus ancien. Une ligne par événement marquan
 - 2026-09 — Lancement de la revente de Pixel sous GrapheneOS
 - 2026-08 — Concept Lucide issu d'une session de coaching business
 - 2026-08 — Niche padel-accessoires écartée après étude de marché
+
+
+---
+Partie de [[CERVEAU]] · voir [[index]] · [[livrables]]

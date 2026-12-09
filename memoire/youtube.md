@@ -101,9 +101,31 @@ Approches à adapter selon contexte :
 - Critères validation : fourchette prix, 3+ points marché hors V4, ou conclusion offre invalide
 - Exclusion : ne pas retenir « centaines de dollars » seul avis avant étude
 
+## Analyse TikTok @charles.delatour (2026-12-09)
+Vidéo 202 s, 30 200 vues : contexte persistant = qualité du rendu IA (sans modèle meilleur ou skills nombreux).
+
+**Consensus renforcé**
+- Cerveau = fichiers Obsidian/Markdown contenant vie, business, règles, skills → enrichi quotidiennement (02:04-02:10)
+- Équivalent QG en place : `memoire/profil.md`, `memoire/index.md`, `CLAUDE.md`
+- Pas de contradiction avec synthèse 4 vidéos (20261203-0900) : même conclusion contexte > outils
+
+**4 idées clés pour le QG**
+1. Règles négatives explicites par type (do / don't) : audits web, annonces, etc. → ajouter section `memoire/profil.md`
+2. Apprentissage par REFUSÉ : chaque refus du contrôleur → une règle courte écrite par archiviste dans `memoire/`
+3. Veille IA automatique → alimentation quotidienne du cerveau : faisable avec agent `veille`
+4. Obsidian/Graphify non nécessaire : Markdown + index suffisent (hypothèse : transcription auto, légende yt-dlp tronquée sur Obsidian)
+
+**Outil réutilisable : transcription locale**
+- `outils/venv-whisper` : faster-whisper small fr
+- Script : `archives/youtube/20261209-1837-analyse-tiktok-delatour/sources/transcrire.py`
+- Dépôts : ffmpeg + Python 3.12 (portée utilisateur)
+- Cas d'usage : vidéos sans sous-titres, indépendance serveurs (pas de Whisper.com API)
+- Limitation : transcription auto non relue (mot « rêves » probablement « règles » à 02:04)
+
 ## Limitation connue
 - 5e vidéo analyse `20261202-1903-analyse-video-4-niveaux` INTROUVABLE. Non reconstituée.
 - Noms modèles (Opus 5.5, Fable), tarifs, fonctions Cowork/Dispatch, anecdotes sécurité V4 : non vérifiés
 - Sous-titres auto probables, non distingués des manuels
 - Repères horaires approx ± 60 s
 - Chiffres tokens V4 sur sa config, ceux QG à mesurer
+- TikTok @charles.delatour vidéo sans vérification : opinion, aucun chiffre marchand, pas de source secondaire

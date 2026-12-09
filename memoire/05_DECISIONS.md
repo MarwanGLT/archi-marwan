@@ -7,3 +7,7 @@ Format : date — décision — raison — qui a décidé. Une décision défini
 - 2026 — Passer de SLAM à SISR — préférence pour le réseau, cap cyber — Marwan
 - 2026-08 — Écarter la niche padel-accessoires — marché saturé (Decathlon, Surgrip Padel, Stock Padel) — Marwan
 - 2026-08 — Nouveau projet business sans stock, orienté service/digital, mené seul — Marwan
+
+
+---
+Partie de [[CERVEAU]] · voir [[index]] · [[livrables]]

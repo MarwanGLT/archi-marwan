@@ -20,3 +20,7 @@ Le détail par prospect ou client vit dans `crm/` : un fichier par contact, nomm
 - Taux de réponse
 - Taux de conversion
 - Panier moyen par activité
+
+
+---
+Partie de [[CERVEAU]] · voir [[index]] · [[livrables]]

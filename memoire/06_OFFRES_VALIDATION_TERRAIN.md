@@ -36,3 +36,7 @@ Une offre n'est "validée" que si un client réel a payé ou s'est engagé. Sino
 
 ## Journal des tests terrain
 Format : date — offre — à qui — prix proposé — résultat — leçon
+
+
+---
+Partie de [[CERVEAU]] · voir [[index]] · [[livrables]]

@@ -25,3 +25,7 @@ Mis à jour à chaque changement. Format : chantier, statut, prochaine action, d
 | Audits de sites | Active | Formaliser l'offre (skill audit-site) | 2026-12-02 |
 | Snack | Actif, livraisons confiées à des particuliers via Snapchat pro | Suivi opérationnel | 2026-12-02 |
 | Nouveau projet business | Étude de marché (padel écarté) | Trouver une niche service/digital | 2026-12-02 |
+
+
+---
+Partie de [[CERVEAU]] · voir [[index]] · [[livrables]]

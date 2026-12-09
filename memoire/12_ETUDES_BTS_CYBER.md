@@ -41,3 +41,7 @@ Format : date — notion — niveau (découvert / compris / maîtrisé) — lien
 6. Sécurité réseau : ACL, pare-feu, VPN
 7. Supervision et inventaire : GLPI, Zabbix
 8. Cyber : TryHackMe Pre-Security puis SOC Level 1
+
+
+---
+Partie de [[CERVEAU]] · voir [[index]] · [[livrables]]

@@ -15,3 +15,7 @@ Hypothèses à tester, questions sans réponse, contradictions repérées. Quand
 
 ## Contradictions
 - (aucune repérée)
+
+
+---
+Partie de [[CERVEAU]] · voir [[index]] · [[livrables]]

@@ -29,3 +29,7 @@ Ce qui ne change pas ou très peu. Modifié uniquement sur décision explicite d
 ## Valeurs de travail
 - Guidance vérifiée par les données, pas de remplissage
 - Concret, actionnable, rapide
+
+
+---
+Partie de [[CERVEAU]] · voir [[index]] · [[livrables]]
